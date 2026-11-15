@@ -14,8 +14,7 @@
 .gallery-card:nth-child(5n+1){grid-column:span 7}
 .gallery-card:nth-child(5n+2){grid-column:span 5}
 .gallery-card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:1.35;background:#e7e7e7}
-.gallery-card img{height:100%;object-fit:cover;transition:transform .5s}
-.gallery-card:hover img{transform:scale(1.04)}
+.gallery-card img{height:100%;object-fit:contain}
 .gallery-card .type-graphic{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:var(--acid);font-size:clamp(50px,7vw,108px);font-weight:900;letter-spacing:-.09em;line-height:.85;transform:rotate(-4deg)}
 .card-meta{display:flex;justify-content:space-between;gap:20px;padding-top:14px}
 .card-meta h2{font-size:clamp(23px,3vw,40px);font-weight:800;line-height:1.08;letter-spacing:-.055em;margin:0 0 9px}
@@ -41,8 +40,7 @@
 .photo-gallery figure{grid-column:span 6;margin:0}
 .photo-gallery figure.wide{grid-column:span 7}
 .photo-gallery figure.narrow{grid-column:span 5}
-.photo-gallery figure img{height:auto;max-height:780px;object-fit:cover;background:#bbb;aspect-ratio:4/3}
-.photo-gallery figure.vertical img{aspect-ratio:3/4}
+.photo-gallery figure img{height:auto;max-height:780px;object-fit:contain;background:transparent}
 .photo-gallery figcaption{font:12px/1.5 var(--mono);margin-top:10px}
 .divider-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}
 .divider-intro h2{font-size:clamp(40px,5vw,70px);letter-spacing:-.07em;margin:0}

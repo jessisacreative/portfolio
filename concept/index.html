@@ -72,13 +72,12 @@
     .project.secondary{grid-column:span 5}
     .project.medium{grid-column:span 4}
     .project[hidden]{display:none}
-    .project figure{margin:0;position:relative;background:#cbc5ba;overflow:hidden}
+    .project figure{margin:0;position:relative;background:#f3f3f3;overflow:hidden}
     .project .frame{aspect-ratio:1.42}
     .project.feature .frame{aspect-ratio:1.19}
     .project.secondary .frame{aspect-ratio:1.45}
     .project.medium .frame{aspect-ratio:1.05}
-    .project img{height:100%;object-fit:cover;transition:transform .65s cubic-bezier(.2,.7,.2,1),filter .3s}
-    .project:hover img{transform:scale(1.045)}
+    .project img{height:100%;object-fit:contain}
     .project:hover .work-overlay{transform:rotate(45deg);background:var(--green)}
     .projectinfo{padding:17px 0 0;display:flex;justify-content:space-between;align-items:start;gap:12px;border-top:1px solid var(--ink);margin-top:13px}
     .projectinfo h3{font-size:clamp(20px,2.3vw,33px);line-height:1.05;letter-spacing:-.045em;margin:0 0 8px;font-weight:800}
@@ -166,7 +165,7 @@
     .projectinfo{border-top:0;margin-top:0}
     .project:hover h3{text-decoration:underline;text-decoration-color:var(--rose);text-underline-offset:.17em}
     .story-right{align-items:start;justify-content:center}
-    .about-portrait{max-width:360px;aspect-ratio:4/3;object-fit:cover;object-position:center 32%}
+    .about-portrait{max-width:320px;height:auto}
     .interest-grid{max-width:790px}
     .feature-card{border:0}
     .notebook{background:var(--paper)}
@@ -186,12 +185,13 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
     .home-photo-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
     .home-photo{text-decoration:none}
-    .home-photo img{aspect-ratio:4/3;object-fit:cover;background:#e7e7e7}
+    .home-photo img{aspect-ratio:4/3;object-fit:contain;background:#f3f3f3}
     .home-photo h3{font-size:clamp(21px,2.6vw,34px);line-height:1.1;margin:14px 0 5px;letter-spacing:-.04em}
     .home-photo p{font-size:14px;margin:0;color:var(--muted)}
     .home-photo:hover h3{text-decoration:underline;text-decoration-color:var(--rose)}
     .work-note{flex-wrap:wrap;justify-content:start}
     .work-note .link-arrow{margin-top:0}
+    .intro-links{display:flex;flex-wrap:wrap;column-gap:20px}
     .home-discipline{padding-block:clamp(48px,7vw,94px);border-top:1px solid var(--line)}
     .discipline-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,4vw,52px);align-items:start}
     .discipline-print img,.content-feature img{object-fit:contain;background:#111}
@@ -233,7 +233,7 @@
       <div class="hero-intro">
         <p>Campaigns and creative work for arts and culture.</p>
         <p>I work at the National Science and Media Museum. Away from work, I photograph gigs and write about music.</p>
-        <a href="#work" class="link-arrow">See selected work <span aria-hidden="true">↓</span></a>
+        <div class="intro-links"><a href="#work" class="link-arrow">See selected work <span aria-hidden="true">↓</span></a><a href="start.html" class="link-arrow">Start here <span aria-hidden="true">↗</span></a></div>
       </div>
     </section>
     <section class="wrap" id="work" aria-labelledby="worktitle">
@@ -348,7 +348,7 @@
         <div><h2>Let's <em>talk.</em></h2><a class="email" href="mailto:jessisacreative@gmail.com">jessisacreative@gmail.com ↗</a></div>
         <div class="footer-side"><a href="https://www.instagram.com/jessisacreative/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/in/jessisacreative/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#home">Back to the top ↑</a></div>
       </div>
-      <div class="footer-bottom micro"><span>© 2026 Jess Watson / @jessisacreative</span><span>West Yorkshire, UK</span></div>
+      <div class="footer-bottom micro"><span>© 2026 Jess Watson / @jessisacreative</span><a href="start.html">Start here ↗</a><span>West Yorkshire, UK</span></div>
     </div>
   </footer>
 </body>
