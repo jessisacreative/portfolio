@@ -30,3 +30,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 nav + nav { margin-top: 26px; }
 .contact { display: flex; flex-wrap: wrap; column-gap: 23px; }
 .contact a { display: inline-block; padding-block: 8px; text-underline-offset: .2em; }
+
+@media(max-width:480px){
+  main{padding-block-start:24px}
+  header{margin-bottom:24px}
+  .contact a{min-height:44px;display:inline-flex;align-items:center}
+}

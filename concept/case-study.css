@@ -49,3 +49,8 @@
 .perspective-links a:hover{color:var(--coral)}
 
 .gallery-grid{align-items:start}
+
+@media(max-width:480px){
+  .sitehead{position:relative}
+  main#main-content,.journal-group{scroll-margin-top:16px}
+}
